@@ -15,13 +15,13 @@ export function LoginPage() {
   }
 
   return (
-    <main className="flex min-h-screen w-full items-center justify-center p-4 sm:p-6 md:p-10">
+    <main className="min-h-screen w-full bg-white">
       <motion.section
-        initial={{ opacity: 0, y: 20, scale: 0.985 }}
-        animate={{ opacity: 1, y: 0, scale: 1 }}
-        transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
         aria-label="Sign in"
-        className="relative grid w-full max-w-[960px] grid-cols-1 overflow-hidden rounded-[22px] bg-white shadow-[0_30px_80px_-20px_rgba(4,28,64,0.48)] lg:min-h-[540px] lg:grid-cols-[1.12fr_0.88fr]"
+        className="relative grid min-h-screen w-full grid-cols-1 overflow-hidden bg-white lg:grid-cols-[1.12fr_0.88fr]"
       >
         <AuthDecorShapes />
 

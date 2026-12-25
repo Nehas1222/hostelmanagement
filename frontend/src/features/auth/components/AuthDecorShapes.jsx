@@ -11,7 +11,7 @@ export function AuthDecorShapes() {
         initial={{ scale: 0.9, opacity: 0, x: -30, y: -20 }}
         animate={{ scale: 1, opacity: 1, x: 0, y: 0 }}
         transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
-        className="sphere-main absolute -top-[160px] -left-[120px] hidden h-[600px] w-[600px] rounded-full lg:block xl:-top-[175px] xl:-left-[130px] xl:h-[640px] xl:w-[640px]"
+        className="sphere-main absolute -top-[22vh] -left-[8vw] hidden h-[105vh] min-h-[620px] w-[105vh] min-w-[620px] rounded-full lg:block"
       />
 
       {/* Mobile / tablet curved top backdrop */}
@@ -41,7 +41,7 @@ export function AuthDecorShapes() {
             delay: 0.8,
           },
         }}
-        className="sphere-bottom-left absolute -bottom-[115px] -left-[95px] hidden h-[270px] w-[270px] rounded-full lg:block"
+        className="sphere-bottom-left absolute -bottom-[18vh] -left-[7vw] hidden h-[46vh] min-h-[260px] w-[46vh] min-w-[260px] rounded-full lg:block"
       />
 
       {/* Floating mid-bottom-left glossy sphere */}
@@ -71,7 +71,7 @@ export function AuthDecorShapes() {
             delay: 0.9,
           },
         }}
-        className="sphere-floating absolute bottom-[18px] left-[250px] hidden h-[195px] w-[195px] rounded-full lg:block xl:left-[268px] xl:h-[212px] xl:w-[212px]"
+        className="sphere-floating absolute bottom-[4vh] left-[25vw] hidden h-[34vh] min-h-[190px] w-[34vh] min-w-[190px] rounded-full lg:block"
       />
 
       {/* Small bottom-right corner accent sphere */}
@@ -79,7 +79,7 @@ export function AuthDecorShapes() {
         initial={{ scale: 0.75, opacity: 0, x: 24, y: 24 }}
         animate={{ scale: 1, opacity: 1, x: 0, y: 0 }}
         transition={{ duration: 0.8, delay: 0.32, ease: [0.22, 1, 0.36, 1] }}
-        className="sphere-corner-right absolute -right-[82px] -bottom-[92px] h-[185px] w-[185px] rounded-full sm:-right-[74px] sm:-bottom-[86px] sm:h-[200px] sm:w-[200px]"
+        className="sphere-corner-right absolute -right-[82px] -bottom-[92px] h-[185px] w-[185px] rounded-full sm:-right-[74px] sm:-bottom-[86px] sm:h-[200px] sm:w-[200px] lg:-right-[6vw] lg:-bottom-[12vh] lg:h-[32vh] lg:w-[32vh]"
       />
     </div>
   )

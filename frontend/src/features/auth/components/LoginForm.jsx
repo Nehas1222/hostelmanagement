@@ -95,7 +95,7 @@ export function LoginForm({
       variants={formContainerVariants}
       initial="hidden"
       animate="visible"
-      className="relative z-10 flex w-full flex-col justify-center px-8 pt-6 pb-10 sm:px-12 lg:px-10 lg:py-14 xl:px-14"
+      className="relative z-10 mx-auto flex w-full max-w-[440px] flex-col justify-center px-8 pt-6 pb-10 sm:px-12 lg:min-h-screen lg:max-w-[460px] lg:px-10 lg:py-14 xl:px-12"
     >
       <motion.div variants={formItemVariants} className="mb-6">
         <h2 className="text-[28px] leading-tight font-bold tracking-[-0.02em] text-ink-heading sm:text-[31px]">
