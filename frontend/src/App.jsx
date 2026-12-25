@@ -1,10 +1,10 @@
 import { MotionConfig } from 'motion/react'
-import { LoginPage } from './pages/LoginPage'
+import { AuthPage } from './pages/AuthPage'
 
 function App() {
   return (
     <MotionConfig reducedMotion="user">
-      <LoginPage />
+      <AuthPage initialMode="login" />
     </MotionConfig>
   )
 }

@@ -5,13 +5,21 @@ import { FormInput } from '../../../components/ui/FormInput'
 import { Button } from '../../../components/ui/Button'
 
 const formContainerVariants = {
-  hidden: { opacity: 0 },
+  hidden: { opacity: 0, x: -28 },
   visible: {
     opacity: 1,
+    x: 0,
     transition: {
-      staggerChildren: 0.065,
-      delayChildren: 0.14,
+      duration: 0.42,
+      ease: [0.22, 1, 0.36, 1],
+      staggerChildren: 0.055,
+      delayChildren: 0.06,
     },
+  },
+  exit: {
+    opacity: 0,
+    x: -24,
+    transition: { duration: 0.24, ease: [0.4, 0, 1, 1] },
   },
 }
 
@@ -95,6 +103,7 @@ export function LoginForm({
       variants={formContainerVariants}
       initial="hidden"
       animate="visible"
+      exit="exit"
       className="relative z-10 mx-auto flex w-full max-w-[440px] flex-col justify-center px-8 pt-6 pb-10 sm:px-12 lg:min-h-screen lg:max-w-[460px] lg:px-10 lg:py-14 xl:px-12"
     >
       <motion.div variants={formItemVariants} className="mb-6">
